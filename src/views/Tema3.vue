@@ -5,7 +5,21 @@
       .titulo-principal.color-acento-contenido
         .titulo-principal__numero
           span 3
-        h1 Titulo de primer nivel
+        h1 Cableado industrial, seguridad y normativa
+
+      Separador
+      //- Inicio Tema3.1
+      .row
+        #t_3_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+          h2 3.1 Cableado industrial
+
+      Separador
+      //- Inicio Tema3.2
+      .row
+        #t_3_2.titulo-segundo.color-acento-contenido(data-aos="fade-right")
+          h2 3.2 Seguridad industrial, SST y normativa ambiental y legal
+
+
 
 </template>
 
