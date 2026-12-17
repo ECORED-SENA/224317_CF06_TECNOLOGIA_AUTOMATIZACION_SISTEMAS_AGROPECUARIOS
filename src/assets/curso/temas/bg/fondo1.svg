@@ -1,0 +1,14 @@
+<svg id="Group_1200270" data-name="Group 1200270" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1327.245" height="424.051" viewBox="0 0 1327.245 424.051">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#537664"/>
+      <stop offset="1" stop-color="#2a3b32" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#537664" stop-opacity="0"/>
+      <stop offset="1" stop-color="#537664"/>
+    </linearGradient>
+  </defs>
+  <path id="Union_5" data-name="Union 5" d="M.488,414.818V223.259L0,222.673V64.258C56.885,14.124,174.18-1.7,283.218.142,370.4,1.616,453.112,15.692,527.387,35.527c65.687,17.542,125.73,39.624,193.639,55.247,167.706,38.586,355.721,3.712,522.961-35.031q40.884-9.47,82.073-18.685V200.125h1.183V414.818Z" transform="translate(0.003 0)" opacity="0.15" fill="url(#linear-gradient)"/>
+  <path id="Union_6" data-name="Union 6" d="M1048.857,356.653c-107.484,0-211.882-21.245-314.068-43.288-100.237-21.623-212.925-41.087-313.441-19.551-40.7,8.72-76.689,21.044-116.06,30.834-44.518,11.07-94.095,18.927-146.345,19.749C99.877,345.327,36.767,338.2,0,316.163V0H1327.243V213.14h-1.183v73.348c-33.724,34.116-112.364,56.381-192.982,65.527a745.669,745.669,0,0,1-84.2,4.638Z" transform="translate(1327.243 424.051) rotate(180)" opacity="0.2" fill="url(#linear-gradient-2)"/>
+</svg>
